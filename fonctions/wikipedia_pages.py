@@ -10,7 +10,7 @@ PAGES = {
     "Academy Award for Best Adapted Screenplay",
     "Academy Award for Best Cinematography",
     "Academy Award for Best Animated Feature",
-    "Academy Award for Best International Feature Film",
+    "List of Academy Award winners and nominees for Best International Feature Film",
     "Academy Award for Best Film Editing",
     "Academy Award for Best Visual Effects",
     "Academy Award for Best Sound",
